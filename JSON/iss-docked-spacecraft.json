@@ -147,11 +147,11 @@
       "launch_mass": null,
       "payload_mass": 5000,
       "launch_vehicle": "Falcon 9",
-      "launch_vehicle_name": null,
+      "launch_vehicle_name": "B1096.9",
       "mission_type": "Cargo",
       "crew": null,
       "mission_patch": "https://upload.wikimedia.org/wikipedia/commons/1/15/Cygnus_NG-25_Patch.png",
-      "mission_patch_2": null,
+      "mission_patch_2": "https://i.ibb.co/Lh1YcbGq/Cygnus-NG-25-4918dbcf91.png",
       "mission_patch_3": null,
       "url": "https://en.wikipedia.org/wiki/Cygnus_NG-25",
       "image": "https://images-assets.nasa.gov/image/iss074e0458270/iss074e0458270~large.jpg?w=1920&h=1078&fit=clip&crop=faces%2Cfocalpoint"
