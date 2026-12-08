@@ -1,3 +1,13 @@
+# [1.131.0](https://github.com/corquaid/international-space-station-APIs/compare/v1.130.0...v1.131.0) (2026-12-08)
+
+
+### Features
+
+* capture of Cygnus NG-25 spacecraft ([20aa2d7](https://github.com/corquaid/international-space-station-APIs/commit/20aa2d7af4745de9dbe165d9f87e961050be60e8))
+* docking of Cygnus NG-25 spacecraft ([9617eed](https://github.com/corquaid/international-space-station-APIs/commit/9617eed29941bf9b87bf2afa9be8f4917964225d))
+
+
+
 # [1.130.0](https://github.com/corquaid/international-space-station-APIs/compare/v1.129.0...v1.130.0) (2026-11-30)
 
 
@@ -31,15 +41,6 @@
 ### Features
 
 * undocking of CRS-35 Dragon spacecraft ([bcb6022](https://github.com/corquaid/international-space-station-APIs/commit/bcb60224f800cd2195955b99bd29aee07740fbd9))
-
-
-
-# [1.126.0](https://github.com/corquaid/international-space-station-APIs/compare/v1.125.0...v1.126.0) (2026-10-15)
-
-
-### Features
-
-* docking of CRS-35 Dragon spacecraft ([3e7584f](https://github.com/corquaid/international-space-station-APIs/commit/3e7584f2264e958a0692cb33cb836931aefaca9f))
 
 
 
